@@ -431,7 +431,10 @@
     background: var(--navy-mid);
   }
   .contact-inner {
-    display: block; max-width: 600px;
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 4rem;
+    align-items: start;
   }
   .contact .section-title { color: var(--white); }
   .contact .section-body { color: rgba(255,255,255,0.55); }
@@ -1400,6 +1403,32 @@
       </div>
     </div>
 
+    <form class="contact-form" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+      <input type="hidden" name="form-name" value="contact" />
+      <p style="display:none">
+        <label>Don't fill this out: <input name="bot-field" /></label>
+      </p>
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label" for="name">Name</label>
+          <input class="form-input" type="text" id="name" name="name" placeholder="Your Full Name" required />
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="email">Email</label>
+          <input class="form-input" type="email" id="email" name="email" placeholder="your.email@company.com" required />
+        </div>
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="subject">Subject</label>
+        <input class="form-input" type="text" id="subject" name="subject" placeholder="Inquiry / Mandate Overview" />
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="message">Message</label>
+        <textarea class="form-input" id="message" name="message" placeholder="How can we assist with your project or transaction?" required></textarea>
+      </div>
+      <button class="form-submit" type="submit">Send Message</button>
+    </form>
+  </div>
 </section>
 
 <!-- FOOTER -->
