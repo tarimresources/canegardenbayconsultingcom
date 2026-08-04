@@ -1,0 +1,5 @@
+[build]
+  publish = "."
+
+[site]
+  site_id = "8227f095-1db5-4f3b-9239-6c1b3e276362"
