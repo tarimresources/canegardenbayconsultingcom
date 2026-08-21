@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="72" fill="#0B1827"/>
+  <rect x="56" y="56" width="400" height="400" rx="34" fill="none" stroke="#B8963E" stroke-width="10" opacity="0.55"/>
+  <text x="256" y="330" text-anchor="middle" font-family="DejaVu Serif" font-size="215" fill="#D4AC5A">CGB</text>
+</svg>

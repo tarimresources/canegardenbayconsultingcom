@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://canegardenbayconsulting.com/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://canegardenbayconsulting.com/images/ocensa-pipeline-map-colombia.jpg</image:loc>
+      <image:title>Ocensa Pipeline Corridor, Colombia</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://canegardenbayconsulting.com/images/puerto-la-cruz-terminal-venezuela.webp</image:loc>
+      <image:title>Puerto La Cruz Crude Oil Terminal, Venezuela</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://canegardenbayconsulting.com/images/tiguino-block-drilling-ecuador.jpg</image:loc>
+      <image:title>Tiguino Drilling Program, Ecuador</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://canegardenbayconsulting.com/images/islamabad-pakistan-operations-base.jpg</image:loc>
+      <image:title>Pakistan Joint Venture Drilling Program</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://canegardenbayconsulting.com/images/line-creek-coal-mine-british-columbia.jpg</image:loc>
+      <image:title>Line Creek Coal Mine, British Columbia</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://canegardenbayconsulting.com/images/tarim-basin-drilling-xinjiang-china.jpg</image:loc>
+      <image:title>Tarim Basin Petroleum Study, China</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://canegardenbayconsulting.com/images/kra-canal-route-map-thailand.jpg</image:loc>
+      <image:title>Kra Canal Strategic Study, Thailand</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://canegardenbayconsulting.com/images/bakken-pump-jacks-north-dakota.jpg</image:loc>
+      <image:title>Bakken Land Assembly, North Dakota</image:title>
+    </image:image>
+  </url>
+</urlset>
